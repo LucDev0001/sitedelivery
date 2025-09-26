@@ -1,0 +1,84 @@
+Novo Pedido Recebido - 19/04/2025 20:34:54
+Cliente: Luciano Severino dos Santos
+Endereço: Rua Dois de Maio 413
+Pagamento: Dinheiro
+Produtos: - Água Com Gás x1 = R$ 5.00\n
+Total: R$ 5,00
+-----------------------------
+Novo Pedido Recebido - 19/04/2025 20:37:13
+Cliente: Luciano Severino dos Santos
+Endereço: Rua Dois de Maio 413
+Pagamento: Dinheiro
+Produtos: - Água Com Gás x1 = R$ 5.00\n
+Total: R$ 5,00
+-----------------------------
+Novo Pedido Recebido - 19/04/2025 20:39:21
+Cliente: Luciano Severino dos Santos
+Endereço: Rua Dois de Maio 413
+Pagamento: Dinheiro
+Produtos: - Água Com Gás x1 = R$ 5.00\n
+Total: R$ 5,00
+-----------------------------
+Novo Pedido Recebido - 19/04/2025 20:40:00
+Cliente: Luciano Severino dos Santos
+Endereço: Rua Dois de Maio 413
+Pagamento: Cartão de Débito
+Produtos: - Água Com Gás x1 = R$ 5.00\n
+Total: R$ 5,00
+-----------------------------
+Novo Pedido Recebido - 19/04/2025 20:52:53
+Cliente: Luciano Severino dos Santos
+Endereço: Rua Dois de Maio 413
+Pagamento: Dinheiro
+Produtos: - Água  Sem Gás  x1 = R$ 5.00\n
+Total: R$ 5,00
+-----------------------------
+Novo Pedido Recebido - 19/04/2025 20:55:23
+Cliente: Luciano Severino dos Santos
+Endereço: Rua Dois de Maio 413
+Pagamento: Dinheiro
+Produtos: - Coca Cola  x1 = R$ 8.50\n
+Total: R$ 8,50
+-----------------------------
+Novo Pedido Recebido - 21/04/2025 22:05:19
+Cliente: Luciano Severino dos Santos
+Endereço: Rua Dois de Maio 413
+Pagamento: Dinheiro
+Produtos: - Queijo x1 = R$ 1.50\n
+Total: R$ 1,50
+-----------------------------
+Novo Pedido Recebido - 22/04/2025 00:33:03
+Cliente: Luciano Severino dos Santos
+Endereço: Rua Dois de Maio 413
+Pagamento: Dinheiro
+Produtos: - Hamburguer Artesanal x1 = R$ 10.00\n
+Total: R$ 10,00
+-----------------------------
+Novo Pedido Recebido - 22/04/2025 00:37:44
+Cliente: Luciano Severino dos Santos
+Endereço: Rua Dois de Maio 413
+Pagamento: Dinheiro
+Produtos: - Hamburguer Artesanal x1 = R$ 10.00\n
+Total: R$ 10,00
+-----------------------------
+Novo Pedido Recebido - 22/04/2025 00:38:54
+Cliente: Luciano Severino dos Santos
+Endereço: Rua Dois de Maio 413
+Pagamento: Dinheiro
+Produtos: - Hamburguer Artesanal x2 = R$ 20.00\n
+Total: R$ 20,00
+-----------------------------
+Novo Pedido Recebido - 22/04/2025 00:40:55
+Cliente: Luciano Severino dos Santos
+Endereço: Rua Dois de Maio 413
+Pagamento: Dinheiro
+Produtos: - Queijo x1 = R$ 1.50\n
+Total: R$ 1,50
+-----------------------------
+Novo Pedido Recebido - 22/04/2025 01:04:51
+Cliente: Luciano Severino dos Santos
+Endereço: Rua Dois de Maio 413
+Pagamento: Pix
+Produtos: - Tiras de Bacon x1 = R$ 2.00\n
+Total: R$ 2,00
+-----------------------------
